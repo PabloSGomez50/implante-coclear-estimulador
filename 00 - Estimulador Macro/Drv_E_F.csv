@@ -1,0 +1,28 @@
+"null","Sourced","Placed","References","Value","Footprint","Quantity"
+1,"","","C4, C5, C6, C7, C22, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32","100n","C_Disc_D4.3mm_W1.9mm_P5.00mm",15
+2,"","","C1, C2, C3, C8, C9, C10, C11, C12, C13, C15, C16, C18, C19","0.1 uF","C_Disc_D4.3mm_W1.9mm_P5.00mm",13
+3,"","","R48, R49, R50, R51, R52, R53, R54, R55, R56, R57, R58, R59, R60, R61, R62, R63",330,"R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",16
+4,"","","R3, R4, R5, R6, R7, R8, R9, R17, R18, R19, R20, R21, R22, R23, R24","1M","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",15
+5,"","","R10, R11, R12, R13, R14, R15, R16, R25, R26, R27, R28, R29, R30, R31, R32","10k","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",15
+6,"","","R33, R34, R35, R36, R37, R38, R39, R40, R41, R42, R43, R44, R45, R46, R47","1K","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",15
+7,"","","R1, R2","R","R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",2
+8,"","","D47, D48, D49, D50, D51, D52, D53, D54, D55, D56, D57, D58, D59, D60, D61, D62","LED","LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder",16
+9,"","","D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14, D15","LED","LED_D5.0mm_Clear",15
+10,"","","D16, D17, D18, D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30","LED","LED_D5.0mm",15
+11,"","","D31, D32, D33, D34, D35, D36, D38, D39, D41, D42, D43, D44","1N4148","D_DO-35_SOD27_P7.62mm_Horizontal",12
+12,"","","D37, D45, D46","BAT42","D_DO-35_SOD27_P7.62mm_Horizontal",3
+13,"","","U1, U2, U3, U4","DG412xJ","DIP-16_W7.62mm",4
+14,"","","U5, U6","74HC595","DIP-16_W7.62mm",2
+15,"","","U7","DG412xY","DIP-16_W7.62mm",1
+16,"","","U9","LM358","DIP-8_W7.62mm",1
+17,"","","Q1, Q2","BC548","TO-92_Inline",2
+18,"","","TP_A1, TP_B1","Conn_01x01","TestPoint_Loop_D2.60mm_Drill1.6mm_Beaded",2
+19,"","","J1","Carga LEDs","PinSocket_1x16_P2.54mm_Vertical",1
+20,"","","J2","Carga RC","PinSocket_1x16_P2.54mm_Vertical",1
+21,"","","J3","Conn_01x16","PinHeader_1x16_P2.54mm_Vertical",1
+22,"","","J4","Current_DACs","PinHeader_1x03_P2.54mm_Vertical",1
+23,"","","J5","Bridge_Control","PinHeader_1x03_P2.54mm_Vertical",1
+24,"","","J6","+15 V GND -15 V","TerminalBlock_Phoenix_MKDS-1,5-3_1x03_P5.00mm_Horizontal",1
+25,"","","J7","SPI_MCU","PinHeader_1x05_P2.54mm_Vertical",1
+26,"","","J8","+5V","TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal",1
+27,"","","J10","Carga R","PinSocket_1x16_P2.54mm_Vertical",1

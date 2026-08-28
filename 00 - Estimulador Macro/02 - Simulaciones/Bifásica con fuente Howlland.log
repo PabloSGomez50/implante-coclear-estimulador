@@ -1,0 +1,49 @@
+Circuit: * C:\Users\IanLesnianski\OneDrive - ADIMRA\Personal\Implante Coclear\Drv_E_F\Drv_E_F_v2\Bifásica con fuente Howlland.asc
+
+Early termination of direct N-R iteration.
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+vernier = 0.5
+vernier = 0.25
+vernier = 0.125
+Gmin = 5.5165
+vernier = 0.0625
+vernier = 0.03125
+vernier = 0.015625
+vernier = 0.0078125
+Gmin = 5.49501
+vernier = 0.00390625
+vernier = 0.00195312
+vernier = 0.000976562
+vernier = 0.000488281
+Gmin = 5.50104
+Gmin = 0
+Gmin stepping failed
+
+Starting source stepping with srcstepmethod=0
+Source Step = 3.0303%
+Source Step = 33.3333%
+Source Step = 63.6364%
+Source Step = 93.9394%
+Source stepping succeeded in finding the operating point.
+
+
+Date: Tue Oct 29 21:27:59 2024
+Total elapsed time: 0.290 seconds.
+
+tnom = 27
+temp = 27
+method = modified trap
+totiter = 4348
+traniter = 2675
+tranpoints = 1257
+accept = 1201
+rejected = 56
+matrix size = 57
+fillins = 209
+solver = Normal
+Avg thread counts: 1.5/2.1/2.1/1.5
+Matrix Compiler1: 17.10 KB object code size  4.4/3.1/[2.2]
+Matrix Compiler2: 8.50 KB object code size  3.9/4.0/[1.3]
+

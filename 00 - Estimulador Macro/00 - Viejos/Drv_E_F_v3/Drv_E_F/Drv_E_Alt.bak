@@ -1,0 +1,459 @@
+EESchema Schematic File Version 4
+LIBS:Drv_E_F-cache
+EELAYER 26 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 5 5
+Title "Driver/matriz de electrodos Implante coclear didactico"
+Date "2024-10-01"
+Rev "0.0"
+Comp "Código del Proyecto: ICECAV0010063"
+Comment1 "mediante procesamiento embebidos de señales"
+Comment2 "PID: Diseño y desarrollo de un implante coclear con fines didacticos,"
+Comment3 "UTN-FRA Laboratorio de Tecnologia Biomédica"
+Comment4 ""
+$EndDescr
+$Comp
+L Drv_E_F-rescue:MM74HC4316M-MM74HC4316M U?
+U 1 1 6717BF97
+P 2300 3100
+AR Path="/6717BF97" Ref="U?"  Part="1" 
+AR Path="/6717B621/6717BF97" Ref="U?"  Part="1" 
+F 0 "U?" H 2300 3870 50  0000 C CNN
+F 1 "MM74HC4316M" H 2300 3779 50  0000 C CNN
+F 2 "SOIC127P600X175-16N" H 2300 3100 50  0001 L BNN
+F 3 "-" H 2300 3100 50  0001 L BNN
+F 4 "SOIC-16" H 2300 3100 50  0001 L BNN "Campo4"
+F 5 "MM74HC4316M" H 2300 3100 50  0001 L BNN "Campo5"
+F 6 "Fairchild semiconductor" H 2300 3100 50  0001 L BNN "Campo6"
+F 7 "1013868" H 2300 3100 50  0001 L BNN "Campo7"
+	1    2300 3100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1600 3400 1600 3600
+Connection ~ 1600 3600
+Wire Wire Line
+	1600 3600 1600 3800
+Connection ~ 1600 3800
+Wire Wire Line
+	1600 3800 1600 4150
+$Comp
+L power:+5V #PWR?
+U 1 1 6717C002
+P 1600 2700
+F 0 "#PWR?" H 1600 2550 50  0001 C CNN
+F 1 "+5V" H 1615 2873 50  0000 C CNN
+F 2 "" H 1600 2700 50  0001 C CNN
+F 3 "" H 1600 2700 50  0001 C CNN
+	1    1600 2700
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR?
+U 1 1 6717C02D
+P 1600 4150
+F 0 "#PWR?" H 1600 3900 50  0001 C CNN
+F 1 "GND" H 1605 3977 50  0000 C CNN
+F 2 "" H 1600 4150 50  0001 C CNN
+F 3 "" H 1600 4150 50  0001 C CNN
+	1    1600 4150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3000 2700 3000 2800
+Wire Wire Line
+	3000 3300 3500 3300
+Wire Wire Line
+	3500 3300 3500 3500
+$Comp
+L power:GND #PWR?
+U 1 1 6717C08E
+P 3500 3600
+F 0 "#PWR?" H 3500 3350 50  0001 C CNN
+F 1 "GND" H 3505 3427 50  0000 C CNN
+F 2 "" H 3500 3600 50  0001 C CNN
+F 3 "" H 3500 3600 50  0001 C CNN
+	1    3500 3600
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3000 3200 3150 3200
+Wire Wire Line
+	3150 3200 3150 3400
+Wire Wire Line
+	3150 3400 3000 3400
+Wire Wire Line
+	3000 2900 3000 3000
+Wire Wire Line
+	3000 3500 3500 3500
+Connection ~ 3500 3500
+Wire Wire Line
+	3500 3500 3500 3600
+$Comp
+L Device:R R?
+U 1 1 6717C21F
+P 3550 2850
+F 0 "R?" H 3620 2896 50  0000 L CNN
+F 1 "10K" H 3620 2805 50  0000 L CNN
+F 2 "" V 3480 2850 50  0001 C CNN
+F 3 "~" H 3550 2850 50  0001 C CNN
+	1    3550 2850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3000 2700 3550 2700
+Connection ~ 3000 2700
+Wire Wire Line
+	3000 3000 3550 3000
+Connection ~ 3000 3000
+Wire Wire Line
+	1600 3100 1600 3000
+Wire Wire Line
+	1600 3000 1250 3000
+Connection ~ 1600 3000
+Wire Wire Line
+	1600 3200 1500 3200
+Wire Wire Line
+	1500 3200 1500 2900
+Wire Wire Line
+	1500 2900 1600 2900
+Wire Wire Line
+	1500 2900 1250 2900
+Connection ~ 1500 2900
+Text Label 1250 2900 0    50   ~ 0
+PWM
+Text Label 1250 3000 0    50   ~ 0
+-PWM
+$Comp
+L Amplifier_Operational:TL082 U?
+U 1 1 6717CA92
+P 4750 2800
+F 0 "U?" H 4750 2433 50  0000 C CNN
+F 1 "TL082" H 4750 2524 50  0000 C CNN
+F 2 "" H 4750 2800 50  0001 C CNN
+F 3 "http://www.ti.com/lit/ds/symlink/tl081.pdf" H 4750 2800 50  0001 C CNN
+	1    4750 2800
+	1    0    0    1   
+$EndComp
+$Comp
+L Amplifier_Operational:TL082 U?
+U 2 1 6717CAED
+P 6550 3250
+F 0 "U?" H 6700 3500 50  0000 C CNN
+F 1 "TL082" H 6750 3400 50  0000 C CNN
+F 2 "" H 6550 3250 50  0001 C CNN
+F 3 "http://www.ti.com/lit/ds/symlink/tl081.pdf" H 6550 3250 50  0001 C CNN
+	2    6550 3250
+	1    0    0    -1  
+$EndComp
+$Comp
+L Amplifier_Operational:TL082 U?
+U 3 1 6717CB3A
+P 5000 4350
+F 0 "U?" H 4958 4396 50  0000 L CNN
+F 1 "TL082" H 4958 4305 50  0000 L CNN
+F 2 "" H 5000 4350 50  0001 C CNN
+F 3 "http://www.ti.com/lit/ds/symlink/tl081.pdf" H 5000 4350 50  0001 C CNN
+	3    5000 4350
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 6717CF92
+P 4100 2700
+F 0 "R?" V 3893 2700 50  0000 C CNN
+F 1 "R" V 3984 2700 50  0000 C CNN
+F 2 "" V 4030 2700 50  0001 C CNN
+F 3 "~" H 4100 2700 50  0001 C CNN
+	1    4100 2700
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 6717D009
+P 4650 2300
+F 0 "R?" V 4443 2300 50  0000 C CNN
+F 1 "R" V 4534 2300 50  0000 C CNN
+F 2 "" V 4580 2300 50  0001 C CNN
+F 3 "~" H 4650 2300 50  0001 C CNN
+	1    4650 2300
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 6717D06B
+P 4100 3000
+F 0 "R?" V 3893 3000 50  0000 C CNN
+F 1 "R" V 3984 3000 50  0000 C CNN
+F 2 "" V 4030 3000 50  0001 C CNN
+F 3 "~" H 4100 3000 50  0001 C CNN
+	1    4100 3000
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 6717D0C8
+P 4350 3200
+F 0 "R?" H 4420 3246 50  0000 L CNN
+F 1 "R" H 4420 3155 50  0000 L CNN
+F 2 "" V 4280 3200 50  0001 C CNN
+F 3 "~" H 4350 3200 50  0001 C CNN
+	1    4350 3200
+	1    0    0    -1  
+$EndComp
+Connection ~ 3550 2700
+Wire Wire Line
+	4250 2700 4350 2700
+Wire Wire Line
+	4500 2300 4350 2300
+Wire Wire Line
+	4350 2300 4350 2700
+Connection ~ 4350 2700
+Wire Wire Line
+	4350 2700 4450 2700
+Connection ~ 3550 3000
+Wire Wire Line
+	4250 3000 4350 3000
+Wire Wire Line
+	4350 3000 4350 3050
+Wire Wire Line
+	4450 2900 4450 3000
+Wire Wire Line
+	4450 3000 4350 3000
+Connection ~ 4350 3000
+Wire Wire Line
+	4800 2300 5150 2300
+Wire Wire Line
+	5150 2300 5150 2800
+Wire Wire Line
+	5050 2800 5150 2800
+$Comp
+L power:+15V #PWR?
+U 1 1 6717EE93
+P 4900 4050
+F 0 "#PWR?" H 4900 3900 50  0001 C CNN
+F 1 "+15V" H 4915 4223 50  0000 C CNN
+F 2 "" H 4900 4050 50  0001 C CNN
+F 3 "" H 4900 4050 50  0001 C CNN
+	1    4900 4050
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:-15V #PWR?
+U 1 1 6717EECE
+P 4900 4650
+F 0 "#PWR?" H 4900 4750 50  0001 C CNN
+F 1 "-15V" H 4915 4823 50  0000 C CNN
+F 2 "" H 4900 4650 50  0001 C CNN
+F 3 "" H 4900 4650 50  0001 C CNN
+	1    4900 4650
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:GND #PWR?
+U 1 1 6717EF7E
+P 4350 3350
+F 0 "#PWR?" H 4350 3100 50  0001 C CNN
+F 1 "GND" H 4355 3177 50  0000 C CNN
+F 2 "" H 4350 3350 50  0001 C CNN
+F 3 "" H 4350 3350 50  0001 C CNN
+	1    4350 3350
+	1    0    0    -1  
+$EndComp
+Wire Notes Line
+	3900 2050 3900 3600
+Wire Notes Line
+	3900 3600 5350 3600
+Wire Notes Line
+	5350 3600 5350 2050
+Wire Notes Line
+	5350 2050 3900 2050
+Text Notes 4700 3350 0    118  ~ 0
+A= 1
+$Comp
+L Device:R R?
+U 1 1 67181A8B
+P 5850 2800
+F 0 "R?" V 5643 2800 50  0000 C CNN
+F 1 "Rin" V 5734 2800 50  0000 C CNN
+F 2 "" V 5780 2800 50  0001 C CNN
+F 3 "~" H 5850 2800 50  0001 C CNN
+	1    5850 2800
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 67181AF4
+P 6650 2800
+F 0 "R?" V 6443 2800 50  0000 C CNN
+F 1 "Rf" V 6534 2800 50  0000 C CNN
+F 2 "" V 6580 2800 50  0001 C CNN
+F 3 "~" H 6650 2800 50  0001 C CNN
+	1    6650 2800
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 67181B84
+P 5850 3350
+F 0 "R?" V 5643 3350 50  0000 C CNN
+F 1 "Rin" V 5734 3350 50  0000 C CNN
+F 2 "" V 5780 3350 50  0001 C CNN
+F 3 "~" H 5850 3350 50  0001 C CNN
+	1    5850 3350
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 67181BE5
+P 6500 3750
+F 0 "R?" V 6293 3750 50  0000 C CNN
+F 1 "Rf" V 6384 3750 50  0000 C CNN
+F 2 "" V 6430 3750 50  0001 C CNN
+F 3 "~" H 6500 3750 50  0001 C CNN
+	1    6500 3750
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 67181C5F
+P 7250 3250
+F 0 "R?" V 7043 3250 50  0000 C CNN
+F 1 "Rsens" V 7134 3250 50  0000 C CNN
+F 2 "" V 7180 3250 50  0001 C CNN
+F 3 "~" H 7250 3250 50  0001 C CNN
+	1    7250 3250
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	5150 2800 5700 2800
+Connection ~ 5150 2800
+Wire Wire Line
+	6000 2800 6250 2800
+Wire Wire Line
+	6250 3150 6250 2800
+Connection ~ 6250 2800
+Wire Wire Line
+	6250 2800 6500 2800
+Wire Wire Line
+	6250 3350 6000 3350
+Wire Wire Line
+	6250 3350 6250 3750
+Wire Wire Line
+	6250 3750 6350 3750
+Connection ~ 6250 3350
+Wire Wire Line
+	6800 2800 6950 2800
+Wire Wire Line
+	6950 2800 6950 3250
+Wire Wire Line
+	6850 3250 6950 3250
+Connection ~ 6950 3250
+Wire Wire Line
+	6950 3250 7100 3250
+Wire Wire Line
+	6650 3750 7400 3750
+Wire Wire Line
+	7400 3750 7400 3250
+Wire Wire Line
+	5700 3350 5600 3350
+Wire Wire Line
+	5600 3350 5600 3450
+$Comp
+L power:GND #PWR?
+U 1 1 671874ED
+P 5600 3450
+F 0 "#PWR?" H 5600 3200 50  0001 C CNN
+F 1 "GND" H 5605 3277 50  0000 C CNN
+F 2 "" H 5600 3450 50  0001 C CNN
+F 3 "" H 5600 3450 50  0001 C CNN
+	1    5600 3450
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR?
+U 1 1 67187C0A
+P 8400 3250
+F 0 "#PWR?" H 8400 3000 50  0001 C CNN
+F 1 "GND" H 8405 3077 50  0000 C CNN
+F 2 "" H 8400 3250 50  0001 C CNN
+F 3 "" H 8400 3250 50  0001 C CNN
+	1    8400 3250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7400 3250 7500 3250
+Connection ~ 7400 3250
+Wire Wire Line
+	8400 3250 8200 3250
+Text Notes 5850 4150 0    118  ~ 0
+Io= Vin x Rf/Rsens/Rin
+Text Label 7600 3250 0    118  ~ 0
+A
+Text Label 8200 3250 0    118  ~ 0
+B
+$Comp
+L Connector_Generic:Conn_01x01 TP_A
+U 1 1 67192FFD
+P 7500 2700
+F 0 "TP_A" V 7420 2612 50  0000 R CNN
+F 1 "Conn_01x01" V 7375 2612 50  0001 R CNN
+F 2 "" H 7500 2700 50  0001 C CNN
+F 3 "~" H 7500 2700 50  0001 C CNN
+	1    7500 2700
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x01 TP_B
+U 1 1 6719308D
+P 8400 2700
+F 0 "TP_B" V 8320 2612 50  0000 R CNN
+F 1 "Conn_01x01" V 8275 2612 50  0001 R CNN
+F 2 "" H 8400 2700 50  0001 C CNN
+F 3 "~" H 8400 2700 50  0001 C CNN
+	1    8400 2700
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	7500 2900 7500 3250
+Connection ~ 7500 3250
+Wire Wire Line
+	7500 3250 7600 3250
+Wire Wire Line
+	8400 2900 8400 3250
+Connection ~ 8400 3250
+Wire Notes Line
+	8950 4300 8950 2000
+Wire Notes Line
+	5500 2000 5500 4300
+Text Notes 5550 2350 0    118  ~ 0
+FCC: fuente howlland. \nLibro de Prutchi, pag 322, fig. 7-11
+Wire Notes Line
+	5500 2000 8950 2000
+Wire Notes Line
+	5500 4300 8950 4300
+$Comp
+L power:+3.3VDAC #PWR?
+U 1 1 67198B4D
+P 3250 3200
+F 0 "#PWR?" H 3400 3150 50  0001 C CNN
+F 1 "+3.3VDAC" V 3270 3298 50  0000 L CNN
+F 2 "" H 3250 3200 50  0001 C CNN
+F 3 "" H 3250 3200 50  0001 C CNN
+	1    3250 3200
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	3250 3200 3150 3200
+Connection ~ 3150 3200
+Wire Wire Line
+	3550 2700 3950 2700
+Wire Wire Line
+	3550 3000 3950 3000
+Text Notes 2000 4600 0    118  ~ 0
+Pte de llaves \nalimentado\ncon VDAC
+Text Notes 1250 4850 0    79   ~ 0
+Faltan level shifter, aca y en las otras hojas
+$EndSCHEMATC

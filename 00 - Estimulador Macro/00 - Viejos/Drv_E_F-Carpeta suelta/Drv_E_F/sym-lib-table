@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "Drv_E_F-rescue")(type "Legacy")(uri "${KIPRJMOD}/Drv_E_F-rescue.lib")(options "")(descr ""))
+)

@@ -1,0 +1,104 @@
+Circuit: * C:\Users\IanLesnianski\OneDrive - ADIMRA\Personal\Implante Coclear\Drv_E_F\Drv_E_F_v2\Estimulador_v_0.asc
+
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+Gmin = 1.07374
+Gmin = 0.115292
+Gmin = 0.0123794
+Gmin = 0.00132923
+Gmin = 0.000142725
+Gmin = 1.5325e-05
+vernier = 0.5
+vernier = 0.25
+Gmin = 1.00601e-05
+vernier = 0.333333
+vernier = 0.444444
+Gmin = 4.08319e-06
+vernier = 0.592592
+vernier = 0.790123
+Gmin = 1.00676e-06
+vernier = 1
+Gmin = 1.28327e-07
+Gmin = 1.3779e-08
+Gmin = 1.47951e-09
+Gmin = 1.58861e-10
+Gmin = 1.70576e-11
+Gmin = 1.83154e-12
+Gmin = 1.9666e-13
+Gmin = 0
+Gmin stepping succeeded in finding the operating point.
+
+Ignoring empty pin current: Ix(u5:vc+)
+Ignoring empty pin current: Ix(u5:vc-)
+Ignoring empty pin current: Ix(u5:vout+)
+Ignoring empty pin current: Ix(u5:vout-)
+Ignoring empty pin current: Ix(u6:vc+)
+Ignoring empty pin current: Ix(u6:vc-)
+Ignoring empty pin current: Ix(u6:vout+)
+Ignoring empty pin current: Ix(u6:vout-)
+Ignoring empty pin current: Ix(u3:vc+)
+Ignoring empty pin current: Ix(u3:vc-)
+Ignoring empty pin current: Ix(u3:vout+)
+Ignoring empty pin current: Ix(u3:vout-)
+Ignoring empty pin current: Ix(u1:vc+)
+Ignoring empty pin current: Ix(u1:vc-)
+Ignoring empty pin current: Ix(u1:vout+)
+Ignoring empty pin current: Ix(u1:vout-)
+Ignoring empty pin current: Ix(u2:a)
+Ignoring empty pin current: Ix(u2:c)
+Ignoring empty pin current: Ix(u4:vc+)
+Ignoring empty pin current: Ix(u4:vc-)
+Ignoring empty pin current: Ix(u4:iout+)
+Ignoring empty pin current: Ix(u4:iout-)
+Ignoring empty pin current: Ix(u7:in)
+Ignoring empty pin current: Ix(u7:out)
+Ignoring empty pin current: Ix(u7:vcc)
+Ignoring empty pin current: Ix(u7:gnd)
+Ignoring empty pin current: Ix(u7:nout)
+Ignoring empty pin current: Ix(u5:vc+)
+Ignoring empty pin current: Ix(u5:vc-)
+Ignoring empty pin current: Ix(u5:vout+)
+Ignoring empty pin current: Ix(u5:vout-)
+Ignoring empty pin current: Ix(u6:vc+)
+Ignoring empty pin current: Ix(u6:vc-)
+Ignoring empty pin current: Ix(u6:vout+)
+Ignoring empty pin current: Ix(u6:vout-)
+Ignoring empty pin current: Ix(u3:vc+)
+Ignoring empty pin current: Ix(u3:vc-)
+Ignoring empty pin current: Ix(u3:vout+)
+Ignoring empty pin current: Ix(u3:vout-)
+Ignoring empty pin current: Ix(u1:vc+)
+Ignoring empty pin current: Ix(u1:vc-)
+Ignoring empty pin current: Ix(u1:vout+)
+Ignoring empty pin current: Ix(u1:vout-)
+Ignoring empty pin current: Ix(u2:a)
+Ignoring empty pin current: Ix(u2:c)
+Ignoring empty pin current: Ix(u4:vc+)
+Ignoring empty pin current: Ix(u4:vc-)
+Ignoring empty pin current: Ix(u4:iout+)
+Ignoring empty pin current: Ix(u4:iout-)
+Ignoring empty pin current: Ix(u7:in)
+Ignoring empty pin current: Ix(u7:out)
+Ignoring empty pin current: Ix(u7:vcc)
+Ignoring empty pin current: Ix(u7:gnd)
+Ignoring empty pin current: Ix(u7:nout)
+
+Date: Sat Nov  9 16:35:51 2024
+Total elapsed time: 1.212 seconds.
+
+tnom = 27
+temp = 27
+method = modified trap
+totiter = 21375
+traniter = 20484
+tranpoints = 7196
+accept = 5331
+rejected = 1865
+matrix size = 473
+fillins = 361
+solver = Normal
+Avg thread counts: 5.0/3.1/1.2/1.1
+Matrix Compiler1: 62.84 KB object code size  11.0/4.2/[2.9]
+Matrix Compiler2: 54.08 KB object code size  4.4/4.4/[1.7]
+

@@ -1,0 +1,614 @@
+EESchema Schematic File Version 4
+LIBS:Drv_E_F-cache
+EELAYER 26 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 2 5
+Title "Driver/matriz de electrodos Implante coclear didactico"
+Date "2024-10-01"
+Rev "0.0"
+Comp "Código del Proyecto: ICECAV0010063"
+Comment1 "mediante procesamiento embebidos de señales"
+Comment2 "PID: Diseño y desarrollo de un implante coclear con fines didacticos,"
+Comment3 "UTN-FRA Laboratorio de Tecnologia Biomédica"
+Comment4 ""
+$EndDescr
+$Comp
+L Device:LED D?
+U 1 1 67270F75
+P 3200 1250
+F 0 "D?" V 3238 1133 50  0000 R CNN
+F 1 "LED" V 3147 1133 50  0000 R CNN
+F 2 "" H 3200 1250 50  0001 C CNN
+F 3 "~" H 3200 1250 50  0001 C CNN
+	1    3200 1250
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270F7C
+P 3200 1650
+F 0 "D?" V 3238 1533 50  0000 R CNN
+F 1 "LED" V 3147 1533 50  0000 R CNN
+F 2 "" H 3200 1650 50  0001 C CNN
+F 3 "~" H 3200 1650 50  0001 C CNN
+	1    3200 1650
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270F83
+P 3200 2050
+F 0 "D?" V 3238 1933 50  0000 R CNN
+F 1 "LED" V 3147 1933 50  0000 R CNN
+F 2 "" H 3200 2050 50  0001 C CNN
+F 3 "~" H 3200 2050 50  0001 C CNN
+	1    3200 2050
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270F8A
+P 3200 2450
+F 0 "D?" V 3238 2333 50  0000 R CNN
+F 1 "LED" V 3147 2333 50  0000 R CNN
+F 2 "" H 3200 2450 50  0001 C CNN
+F 3 "~" H 3200 2450 50  0001 C CNN
+	1    3200 2450
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270F91
+P 3200 2850
+F 0 "D?" V 3238 2733 50  0000 R CNN
+F 1 "LED" V 3147 2733 50  0000 R CNN
+F 2 "" H 3200 2850 50  0001 C CNN
+F 3 "~" H 3200 2850 50  0001 C CNN
+	1    3200 2850
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270F98
+P 3200 3250
+F 0 "D?" V 3238 3133 50  0000 R CNN
+F 1 "LED" V 3147 3133 50  0000 R CNN
+F 2 "" H 3200 3250 50  0001 C CNN
+F 3 "~" H 3200 3250 50  0001 C CNN
+	1    3200 3250
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270F9F
+P 3200 3650
+F 0 "D?" V 3238 3533 50  0000 R CNN
+F 1 "LED" V 3147 3533 50  0000 R CNN
+F 2 "" H 3200 3650 50  0001 C CNN
+F 3 "~" H 3200 3650 50  0001 C CNN
+	1    3200 3650
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270FA6
+P 3200 4050
+F 0 "D?" V 3238 3933 50  0000 R CNN
+F 1 "LED" V 3147 3933 50  0000 R CNN
+F 2 "" H 3200 4050 50  0001 C CNN
+F 3 "~" H 3200 4050 50  0001 C CNN
+	1    3200 4050
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270FAD
+P 3200 4450
+F 0 "D?" V 3238 4333 50  0000 R CNN
+F 1 "LED" V 3147 4333 50  0000 R CNN
+F 2 "" H 3200 4450 50  0001 C CNN
+F 3 "~" H 3200 4450 50  0001 C CNN
+	1    3200 4450
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270FB4
+P 3200 4850
+F 0 "D?" V 3238 4733 50  0000 R CNN
+F 1 "LED" V 3147 4733 50  0000 R CNN
+F 2 "" H 3200 4850 50  0001 C CNN
+F 3 "~" H 3200 4850 50  0001 C CNN
+	1    3200 4850
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270FBB
+P 3200 5250
+F 0 "D?" V 3238 5133 50  0000 R CNN
+F 1 "LED" V 3147 5133 50  0000 R CNN
+F 2 "" H 3200 5250 50  0001 C CNN
+F 3 "~" H 3200 5250 50  0001 C CNN
+	1    3200 5250
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270FC2
+P 3200 5650
+F 0 "D?" V 3238 5533 50  0000 R CNN
+F 1 "LED" V 3147 5533 50  0000 R CNN
+F 2 "" H 3200 5650 50  0001 C CNN
+F 3 "~" H 3200 5650 50  0001 C CNN
+	1    3200 5650
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270FC9
+P 3200 6050
+F 0 "D?" V 3238 5933 50  0000 R CNN
+F 1 "LED" V 3147 5933 50  0000 R CNN
+F 2 "" H 3200 6050 50  0001 C CNN
+F 3 "~" H 3200 6050 50  0001 C CNN
+	1    3200 6050
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270FD0
+P 3200 6450
+F 0 "D?" V 3238 6333 50  0000 R CNN
+F 1 "LED" V 3147 6333 50  0000 R CNN
+F 2 "" H 3200 6450 50  0001 C CNN
+F 3 "~" H 3200 6450 50  0001 C CNN
+	1    3200 6450
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270FD7
+P 3200 6850
+F 0 "D?" V 3238 6733 50  0000 R CNN
+F 1 "LED" V 3147 6733 50  0000 R CNN
+F 2 "" H 3200 6850 50  0001 C CNN
+F 3 "~" H 3200 6850 50  0001 C CNN
+	1    3200 6850
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270FDE
+P 2750 1250
+F 0 "D?" V 2788 1133 50  0000 R CNN
+F 1 "LED" V 2697 1133 50  0000 R CNN
+F 2 "" H 2750 1250 50  0001 C CNN
+F 3 "~" H 2750 1250 50  0001 C CNN
+	1    2750 1250
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270FE5
+P 2750 1650
+F 0 "D?" V 2788 1533 50  0000 R CNN
+F 1 "LED" V 2697 1533 50  0000 R CNN
+F 2 "" H 2750 1650 50  0001 C CNN
+F 3 "~" H 2750 1650 50  0001 C CNN
+	1    2750 1650
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270FEC
+P 2750 2050
+F 0 "D?" V 2788 1933 50  0000 R CNN
+F 1 "LED" V 2697 1933 50  0000 R CNN
+F 2 "" H 2750 2050 50  0001 C CNN
+F 3 "~" H 2750 2050 50  0001 C CNN
+	1    2750 2050
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270FF3
+P 2750 2450
+F 0 "D?" V 2788 2333 50  0000 R CNN
+F 1 "LED" V 2697 2333 50  0000 R CNN
+F 2 "" H 2750 2450 50  0001 C CNN
+F 3 "~" H 2750 2450 50  0001 C CNN
+	1    2750 2450
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67270FFA
+P 2750 2850
+F 0 "D?" V 2788 2733 50  0000 R CNN
+F 1 "LED" V 2697 2733 50  0000 R CNN
+F 2 "" H 2750 2850 50  0001 C CNN
+F 3 "~" H 2750 2850 50  0001 C CNN
+	1    2750 2850
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67271001
+P 2750 3250
+F 0 "D?" V 2788 3133 50  0000 R CNN
+F 1 "LED" V 2697 3133 50  0000 R CNN
+F 2 "" H 2750 3250 50  0001 C CNN
+F 3 "~" H 2750 3250 50  0001 C CNN
+	1    2750 3250
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67271008
+P 2750 3650
+F 0 "D?" V 2788 3533 50  0000 R CNN
+F 1 "LED" V 2697 3533 50  0000 R CNN
+F 2 "" H 2750 3650 50  0001 C CNN
+F 3 "~" H 2750 3650 50  0001 C CNN
+	1    2750 3650
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 6727100F
+P 2750 4050
+F 0 "D?" V 2788 3933 50  0000 R CNN
+F 1 "LED" V 2697 3933 50  0000 R CNN
+F 2 "" H 2750 4050 50  0001 C CNN
+F 3 "~" H 2750 4050 50  0001 C CNN
+	1    2750 4050
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67271016
+P 2750 4450
+F 0 "D?" V 2788 4333 50  0000 R CNN
+F 1 "LED" V 2697 4333 50  0000 R CNN
+F 2 "" H 2750 4450 50  0001 C CNN
+F 3 "~" H 2750 4450 50  0001 C CNN
+	1    2750 4450
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 6727101D
+P 2750 4850
+F 0 "D?" V 2788 4733 50  0000 R CNN
+F 1 "LED" V 2697 4733 50  0000 R CNN
+F 2 "" H 2750 4850 50  0001 C CNN
+F 3 "~" H 2750 4850 50  0001 C CNN
+	1    2750 4850
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67271024
+P 2750 5250
+F 0 "D?" V 2788 5133 50  0000 R CNN
+F 1 "LED" V 2697 5133 50  0000 R CNN
+F 2 "" H 2750 5250 50  0001 C CNN
+F 3 "~" H 2750 5250 50  0001 C CNN
+	1    2750 5250
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 6727102B
+P 2750 5650
+F 0 "D?" V 2788 5533 50  0000 R CNN
+F 1 "LED" V 2697 5533 50  0000 R CNN
+F 2 "" H 2750 5650 50  0001 C CNN
+F 3 "~" H 2750 5650 50  0001 C CNN
+	1    2750 5650
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67271032
+P 2750 6050
+F 0 "D?" V 2788 5933 50  0000 R CNN
+F 1 "LED" V 2697 5933 50  0000 R CNN
+F 2 "" H 2750 6050 50  0001 C CNN
+F 3 "~" H 2750 6050 50  0001 C CNN
+	1    2750 6050
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67271039
+P 2750 6450
+F 0 "D?" V 2788 6333 50  0000 R CNN
+F 1 "LED" V 2697 6333 50  0000 R CNN
+F 2 "" H 2750 6450 50  0001 C CNN
+F 3 "~" H 2750 6450 50  0001 C CNN
+	1    2750 6450
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67271040
+P 2750 6850
+F 0 "D?" V 2788 6733 50  0000 R CNN
+F 1 "LED" V 2697 6733 50  0000 R CNN
+F 2 "" H 2750 6850 50  0001 C CNN
+F 3 "~" H 2750 6850 50  0001 C CNN
+	1    2750 6850
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	2750 1100 3200 1100
+Wire Wire Line
+	2750 1500 2750 1400
+Wire Wire Line
+	2750 1500 3200 1500
+Connection ~ 2750 1500
+Wire Wire Line
+	3200 1500 3200 1400
+Connection ~ 3200 1500
+Wire Wire Line
+	2750 1800 2750 1900
+Wire Wire Line
+	2750 1900 3200 1900
+Connection ~ 2750 1900
+Wire Wire Line
+	3200 1900 3200 1800
+Connection ~ 3200 1900
+Wire Wire Line
+	2750 2200 2750 2300
+Wire Wire Line
+	2750 2300 3200 2300
+Connection ~ 2750 2300
+Wire Wire Line
+	3200 2300 3200 2200
+Connection ~ 3200 2300
+Wire Wire Line
+	2750 2600 2750 2700
+Wire Wire Line
+	2750 2700 3200 2700
+Connection ~ 2750 2700
+Wire Wire Line
+	3200 2700 3200 2600
+Connection ~ 3200 2700
+Wire Wire Line
+	2750 3000 2750 3100
+Wire Wire Line
+	2750 3100 3200 3100
+Connection ~ 2750 3100
+Wire Wire Line
+	3200 3100 3200 3000
+Connection ~ 3200 3100
+Wire Wire Line
+	2750 3400 2750 3500
+Wire Wire Line
+	2750 3500 3200 3500
+Connection ~ 2750 3500
+Wire Wire Line
+	3200 3400 3200 3500
+Connection ~ 3200 3500
+Wire Wire Line
+	2750 3800 2750 3900
+Wire Wire Line
+	2750 3900 3200 3900
+Connection ~ 2750 3900
+Wire Wire Line
+	3200 3900 3200 3800
+Connection ~ 3200 3900
+Wire Wire Line
+	2750 4200 2750 4300
+Wire Wire Line
+	2750 4300 3200 4300
+Connection ~ 2750 4300
+Wire Wire Line
+	3200 4300 3200 4200
+Connection ~ 3200 4300
+Wire Wire Line
+	2750 4600 2750 4700
+Wire Wire Line
+	2750 4700 3200 4700
+Connection ~ 2750 4700
+Wire Wire Line
+	3200 4700 3200 4600
+Connection ~ 3200 4700
+Wire Wire Line
+	2750 5000 2750 5100
+Wire Wire Line
+	2750 5100 3200 5100
+Connection ~ 2750 5100
+Wire Wire Line
+	3200 5100 3200 5000
+Connection ~ 3200 5100
+Wire Wire Line
+	2750 5400 2750 5500
+Wire Wire Line
+	2750 5500 3200 5500
+Connection ~ 2750 5500
+Wire Wire Line
+	3200 5500 3200 5400
+Connection ~ 3200 5500
+Wire Wire Line
+	2750 5800 2750 5900
+Wire Wire Line
+	2750 5900 3200 5900
+Connection ~ 2750 5900
+Wire Wire Line
+	3200 5900 3200 5800
+Connection ~ 3200 5900
+Wire Wire Line
+	2750 6200 2750 6300
+Wire Wire Line
+	2750 6300 3200 6300
+Connection ~ 2750 6300
+Wire Wire Line
+	3200 6300 3200 6200
+Connection ~ 3200 6300
+Wire Wire Line
+	2750 6600 2750 6700
+Wire Wire Line
+	2750 6700 3200 6700
+Connection ~ 2750 6700
+Wire Wire Line
+	3200 6700 3200 6600
+Connection ~ 3200 6700
+Wire Wire Line
+	2750 7000 2750 7100
+Wire Wire Line
+	2750 7100 3200 7100
+Wire Wire Line
+	3200 7100 3200 7000
+Text Notes 2650 950  0    50   ~ 0
+Verdes
+Text Notes 3150 950  0    50   ~ 0
+Rojos
+$Comp
+L Connector_Generic:Conn_02x08_Odd_Even J?
+U 1 1 6736BEF9
+P 6050 3250
+AR Path="/6736BEF9" Ref="J?"  Part="1" 
+AR Path="/672702CD/6736BEF9" Ref="J?"  Part="1" 
+F 0 "J?" H 6100 3675 50  0000 C CNN
+F 1 "Conn_02x08_Odd_Even" H 6100 3676 50  0001 C CNN
+F 2 "" H 6050 3250 50  0001 C CNN
+F 3 "~" H 6050 3250 50  0001 C CNN
+	1    6050 3250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5850 2950 5600 2950
+Wire Wire Line
+	5850 3050 5600 3050
+Wire Wire Line
+	5850 3150 5600 3150
+Wire Wire Line
+	5850 3250 5600 3250
+Wire Wire Line
+	5850 3350 5600 3350
+Wire Wire Line
+	5850 3450 5600 3450
+Wire Wire Line
+	5850 3550 5600 3550
+Wire Wire Line
+	5850 3650 5600 3650
+Wire Wire Line
+	6350 2950 6550 2950
+Wire Wire Line
+	6350 3050 6550 3050
+Wire Wire Line
+	6350 3150 6550 3150
+Wire Wire Line
+	6350 3250 6550 3250
+Wire Wire Line
+	6350 3350 6550 3350
+Wire Wire Line
+	6350 3450 6550 3450
+Wire Wire Line
+	6350 3550 6550 3550
+Wire Wire Line
+	6350 3650 6550 3650
+Text Label 5600 2950 0    50   ~ 0
+E1
+Text Label 6550 2950 0    50   ~ 0
+E2
+Text Label 5600 3050 0    50   ~ 0
+E3
+Text Label 6550 3050 0    50   ~ 0
+E4
+Text Label 5600 3150 0    50   ~ 0
+E5
+Text Label 6550 3150 0    50   ~ 0
+E6
+Text Label 5600 3250 0    50   ~ 0
+E7
+Text Label 6550 3250 0    50   ~ 0
+E8
+Text Label 5600 3350 0    50   ~ 0
+E9
+Text Label 6550 3350 0    50   ~ 0
+E10
+Text Label 5600 3450 0    50   ~ 0
+E11
+Text Label 6550 3450 0    50   ~ 0
+E12
+Text Label 5600 3550 0    50   ~ 0
+E13
+Text Label 6550 3550 0    50   ~ 0
+E14
+Text Label 5600 3650 0    50   ~ 0
+E15
+Text Label 6550 3650 0    50   ~ 0
+E16
+Wire Wire Line
+	3450 1100 3200 1100
+Wire Wire Line
+	3450 1900 3200 1900
+Wire Wire Line
+	3450 2700 3200 2700
+Wire Wire Line
+	3450 3500 3200 3500
+Wire Wire Line
+	3450 4300 3200 4300
+Wire Wire Line
+	3450 5100 3200 5100
+Wire Wire Line
+	3450 5900 3200 5900
+Wire Wire Line
+	3450 6700 3200 6700
+Wire Wire Line
+	3200 1500 3450 1500
+Wire Wire Line
+	3200 2300 3450 2300
+Wire Wire Line
+	3200 3100 3450 3100
+Wire Wire Line
+	3200 3900 3450 3900
+Wire Wire Line
+	3200 4700 3450 4700
+Wire Wire Line
+	3200 5500 3450 5500
+Wire Wire Line
+	3200 6300 3450 6300
+Wire Wire Line
+	3200 7100 3450 7100
+Text Label 3450 1100 0    50   ~ 0
+E1
+Text Label 3450 1500 0    50   ~ 0
+E2
+Text Label 3450 1900 0    50   ~ 0
+E3
+Text Label 3450 2300 0    50   ~ 0
+E4
+Text Label 3450 2700 0    50   ~ 0
+E5
+Text Label 3450 3100 0    50   ~ 0
+E6
+Text Label 3450 3500 0    50   ~ 0
+E7
+Text Label 3450 3900 0    50   ~ 0
+E8
+Text Label 3450 4300 0    50   ~ 0
+E9
+Text Label 3450 4700 0    50   ~ 0
+E10
+Text Label 3450 5100 0    50   ~ 0
+E11
+Text Label 3450 5500 0    50   ~ 0
+E12
+Text Label 3450 5900 0    50   ~ 0
+E13
+Text Label 3450 6300 0    50   ~ 0
+E14
+Text Label 3450 6700 0    50   ~ 0
+E15
+Text Label 3450 7100 0    50   ~ 0
+E16
+Connection ~ 3200 1100
+Connection ~ 3200 7100
+$EndSCHEMATC
