@@ -51,7 +51,7 @@
         "silk_text_upright": false,
         "zones": {
           "border_display_style": 2,
-          "border_hatch_pitch": 0.5,
+          "border_hatch_pitch": 0.4,
           "corner_radius": 0.0,
           "corner_smoothing": 0,
           "fill_mode": 0,
@@ -545,7 +545,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "gerbers/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
@@ -692,7 +692,7 @@
         "uuid": "a4709f88-d8e8-4c52-a110-932167d7afda"
       }
     ],
-    "used_designators": "J1-7,U1,A1,#PWR1-20",
+    "used_designators": "J1-8,U1,A1,#PWR1-23",
     "variants": []
   },
   "sheets": [
