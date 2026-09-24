@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Slide_SW") (type "KiCad") (uri "${KIPRJMOD}/Slide_SW.pretty") (options "") (descr ""))
+)
