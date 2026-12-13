@@ -1,20 +1,17 @@
-(kicad_sch (version 20211123) (generator eeschema)
-
-  (uuid 588771aa-db94-4e30-95b7-45a76f13e0eb)
-
-  (paper "A4")
-
-  (title_block
-    (title "Driver/matriz de electrodos Implante coclear didactico")
-    (date "2024-10-01")
-    (rev "0.0")
-    (company "Código del Proyecto: ICECAV0010063")
-    (comment 1 "mediante procesamiento embebidos de señales")
-    (comment 2 "PID: Diseño y desarrollo de un implante coclear con fines didacticos,")
-    (comment 3 "UTN-FRA Laboratorio de Tecnologia Biomédica")
-  )
-
-  (lib_symbols
-  )
-
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "588771aa-db94-4e30-95b7-45a76f13e0eb")
+	(paper "A4")
+	(title_block
+		(title "Driver/matriz de electrodos Implante coclear didactico")
+		(date "2024-10-01")
+		(rev "0.0")
+		(company "Código del Proyecto: ICECAV0010063")
+		(comment 1 "mediante procesamiento embebidos de señales")
+		(comment 2 "PID: Diseño y desarrollo de un implante coclear con fines didacticos,")
+		(comment 3 "UTN-FRA Laboratorio de Tecnologia Biomédica")
+	)
+	(lib_symbols)
 )
